@@ -1,0 +1,942 @@
+{
+  "entities": {
+    "AppConfig": {
+      "title": "AppConfig",
+      "description": "Global application settings managed by admin",
+      "type": "object",
+      "properties": {
+        "adminEmail": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 150,
+          "description": "Admin Google account email"
+        },
+        "price": {
+          "type": "number",
+          "description": "Monthly subscription price in BDT"
+        },
+        "trialDays": {
+          "type": "integer",
+          "description": "Free trial duration in days"
+        },
+        "bkashNumber": {
+          "type": "string",
+          "maxLength": 20,
+          "pattern": "^[0-9]{11,15}$",
+          "description": "Admin bKash receiving number"
+        },
+        "whatsappNumber": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Support WhatsApp number"
+        },
+        "rateLimitPerMin": {
+          "type": "integer",
+          "description": "Per-user backend AI requests per minute"
+        },
+        "notifyCustomerEmail": {
+          "type": "boolean",
+          "description": "Whether to notify customers by email when a payment is approved or rejected"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "adminEmail",
+        "price",
+        "trialDays",
+        "bkashNumber",
+        "whatsappNumber",
+        "rateLimitPerMin",
+        "updatedAt"
+      ]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User shop profile without subscription or role fields",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "biz": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "ph": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 150
+        },
+        "profileComplete": {
+          "type": "boolean"
+        },
+        "deductPersonalFromProfit": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "name",
+        "biz",
+        "ph",
+        "email",
+        "profileComplete",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserSubscription": {
+      "title": "UserSubscription",
+      "description": "User subscription and trial state",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["trial", "active", "expired", "cancelled"]
+        },
+        "expiry": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "trialUsed": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 150
+        }
+      },
+      "required": [
+        "uid",
+        "status",
+        "expiry",
+        "trialUsed",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Income or expense ledger entry",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["income", "expense"]
+        },
+        "amt": {
+          "type": "number"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "cat": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "personal": {
+          "type": "boolean"
+        },
+        "info": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 20,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "pid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "q": {
+          "type": "number"
+        },
+        "k": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "source": {
+          "type": "string",
+          "enum": ["manual", "legacy"]
+        },
+        "migrated": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "type",
+        "amt",
+        "note",
+        "date",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Shop inventory product",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "qty": {
+          "type": "number"
+        },
+        "price": {
+          "type": "number"
+        },
+        "cost": {
+          "type": "number"
+        },
+        "costUnknown": {
+          "type": "boolean"
+        },
+        "lowStockThreshold": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "name",
+        "qty",
+        "price",
+        "cost",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Purchase": {
+      "title": "Purchase",
+      "description": "Inventory purchase record (adds stock, never an expense)",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "productId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "productName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "qty": {
+          "type": "number"
+        },
+        "unitCost": {
+          "type": "number"
+        },
+        "totalCost": {
+          "type": "number"
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 20,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "supplier": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "paidNow": {
+          "type": "number"
+        },
+        "debtId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "sellingPrice": {
+          "type": "number"
+        },
+        "migratedFromTxId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "productId",
+        "productName",
+        "qty",
+        "unitCost",
+        "totalCost",
+        "date",
+        "paidNow",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Inventory sale record with snapshotted COGS and cash-basis collections",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "productId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "productName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "qty": {
+          "type": "number"
+        },
+        "unitPrice": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "cogsPerUnit": {
+          "type": "number"
+        },
+        "totalCogs": {
+          "type": "number"
+        },
+        "costUnknown": {
+          "type": "boolean"
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 20,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "customer": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "paidNow": {
+          "type": "number"
+        },
+        "collections": {
+          "type": "array"
+        },
+        "debtId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "migratedFromTxId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "productId",
+        "productName",
+        "qty",
+        "unitPrice",
+        "total",
+        "costUnknown",
+        "date",
+        "paidNow",
+        "collections",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Debt": {
+      "title": "Debt",
+      "description": "Receivable or payable customer debt record",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["receive", "pay"]
+        },
+        "debtType": {
+          "type": "string",
+          "enum": [
+            "sale_receivable",
+            "service_receivable",
+            "loan_given",
+            "purchase_payable",
+            "expense_payable",
+            "loan_taken"
+          ]
+        },
+        "person": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "amt": {
+          "type": "number"
+        },
+        "paid": {
+          "type": "number"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 20,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "photo": {
+          "type": "string",
+          "maxLength": 120000
+        },
+        "pays": {
+          "type": "array"
+        },
+        "saleId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "purchaseId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "cat": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "kind",
+        "person",
+        "amt",
+        "paid",
+        "note",
+        "date",
+        "phone",
+        "photo",
+        "pays",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PaymentRequest": {
+      "title": "PaymentRequest",
+      "description": "Manual bKash payment verification request",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "userEmail": {
+          "type": "string",
+          "maxLength": 150
+        },
+        "userName": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "shopName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "userPhone": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "senderBkash": {
+          "type": "string",
+          "minLength": 11,
+          "maxLength": 20
+        },
+        "trxId": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 40
+        },
+        "amount": {
+          "type": "number"
+        },
+        "plan": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "currentExpiryMs": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "approved", "rejected"]
+        },
+        "adminNote": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "emailStatus": {
+          "type": "string",
+          "enum": ["sending", "sent", "failed"]
+        },
+        "emailError": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "emailSentAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "approvedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "approvedBy": {
+          "type": "string",
+          "maxLength": 150
+        },
+        "rejectedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "userEmail",
+        "userName",
+        "shopName",
+        "senderBkash",
+        "trxId",
+        "amount",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AiAdvice": {
+      "title": "AiAdvice",
+      "description": "Cached AI business cost and income advice per period",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "periodKey": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "tips": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "periodKey",
+        "tips",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Note": {
+      "title": "Note",
+      "description": "Shopkeeper personal notepad entry stored under users/{uid}/notes",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 150
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "pinned": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "title",
+        "text",
+        "pinned",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CatalogMeta": {
+      "title": "CatalogMeta",
+      "description": "Shared bucket classifier metadata and shop/personal expense keyword lists (/config/catalog_meta)",
+      "type": "object",
+      "properties": {
+        "version": { "type": "integer" },
+        "shopExpenseKeywords": { "type": "array" },
+        "personalExpenseKeywords": { "type": "array" },
+        "itemCount": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "version",
+        "shopExpenseKeywords",
+        "personalExpenseKeywords",
+        "itemCount",
+        "updatedAt"
+      ]
+    },
+    "CatalogItem": {
+      "title": "CatalogItem",
+      "description": "Shared Bengali shop/personal/ask classification catalog item",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "aliases": { "type": "array" },
+        "bucket": { "type": "string", "enum": ["product", "personal", "ask"] },
+        "uncertain": { "type": "boolean" },
+        "confirmed": { "type": "boolean" },
+        "source": { "type": "string", "maxLength": 50 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "name",
+        "aliases",
+        "bucket",
+        "uncertain",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserItemRule": {
+      "title": "UserItemRule",
+      "description": "Per-user learned item classification override and frequency metadata",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "normalizedItem": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "bucket": {
+          "type": "string",
+          "enum": [
+            "product",
+            "product_purchase",
+            "product_sale",
+            "shop_expense",
+            "personal_expense",
+            "other_income"
+          ]
+        },
+        "category": { "type": "string", "maxLength": 40 },
+        "source": {
+          "type": "string",
+          "enum": ["user_confirmed", "user_corrected", "inferred"]
+        },
+        "count": { "type": "integer" },
+        "lastUsedMs": { "type": "number" },
+        "conflict": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "uid",
+        "normalizedItem",
+        "displayName",
+        "bucket",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProductAlias": {
+      "title": "ProductAlias",
+      "description": "Per-user spoken variant to product mapping",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "normalizedAlias": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "aliasText": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "productName": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "uid",
+        "normalizedAlias",
+        "aliasText",
+        "productId",
+        "productName",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProductStats": {
+      "title": "ProductStats",
+      "description": "Per-user last purchase/sale prices and typical prices per product",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "productName": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "lastPurchase": { "type": "object" },
+        "lastSale": { "type": "object" },
+        "typicalCost": { "type": "number" },
+        "typicalPrice": { "type": "number" },
+        "purchaseCount": { "type": "integer" },
+        "saleCount": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "uid",
+        "productId",
+        "productName",
+        "purchaseCount",
+        "saleCount",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/config/{configId}": {
+      "schema": { "$ref": "#/entities/AppConfig" },
+      "description": "Global config document (/config/app) and catalog metadata (/config/catalog_meta) editable only by admin"
+    },
+    "/catalog_items/{itemId}": {
+      "schema": { "$ref": "#/entities/CatalogItem" },
+      "description": "Shared read-only (admin-editable) bucket classifier item catalog"
+    },
+    "/user_item_rules/{ruleId}": {
+      "schema": { "$ref": "#/entities/UserItemRule" },
+      "description": "Per-user learned item classification overrides"
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile document"
+    },
+    "/users/{userId}/meta/{metaId}": {
+      "schema": { "$ref": "#/entities/UserSubscription" },
+      "description": "User subscription status and expiry (/users/{userId}/meta/sub)"
+    },
+    "/users/{userId}/transactions/{txId}": {
+      "schema": { "$ref": "#/entities/Transaction" },
+      "description": "User bookkeeping transactions"
+    },
+    "/users/{userId}/products/{prodId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "User shop products"
+    },
+    "/users/{userId}/purchases/{purchaseId}": {
+      "schema": { "$ref": "#/entities/Purchase" },
+      "description": "User inventory purchases (stock additions, never expenses)"
+    },
+    "/users/{userId}/sales/{saleId}": {
+      "schema": { "$ref": "#/entities/Sale" },
+      "description": "User inventory sales with snapshotted COGS and collections"
+    },
+    "/users/{userId}/debts/{debtId}": {
+      "schema": { "$ref": "#/entities/Debt" },
+      "description": "User customer receivable and payable debts"
+    },
+    "/users/{userId}/advice/{adviceId}": {
+      "schema": { "$ref": "#/entities/AiAdvice" },
+      "description": "Cached AI financial tips per report period"
+    },
+    "/users/{userId}/notes/{noteId}": {
+      "schema": { "$ref": "#/entities/Note" },
+      "description": "Shopkeeper notepad entries"
+    },
+    "/users/{userId}/product_aliases/{aliasId}": {
+      "schema": { "$ref": "#/entities/ProductAlias" },
+      "description": "Private per-user spoken product variant aliases"
+    },
+    "/users/{userId}/product_stats/{statId}": {
+      "schema": { "$ref": "#/entities/ProductStats" },
+      "description": "Private per-user product last-cost and last-sale stats"
+    },
+    "/payments/{paymentId}": {
+      "schema": { "$ref": "#/entities/PaymentRequest" },
+      "description": "Manual bKash payment requests reviewed by admin"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+const SYS=`You are the parser/assistant inside "আমার হিসাব", a Bengali bookkeeping app for small garages/shops in Bangladesh. The user speaks or types Bengali (speech-to-text output is often noisy: misspelled words, missing spaces, Bengali or English digits, number words like "পাঁচ হাজার"=5000, "দেড় হাজার"=1500, "আড়াই হাজার"=2500). Understand the MEANING and reply with ONE JSON object only (no markdown).
+
+Fields: {"intent":"income|expense|receive|pay|sale|buy|prod|answer|unknown","amt":number,"note":"short Bengali label","person":"name without suffix like র/ের/কে","product":"product name","phone":"digits only","qty":number,"unit_cost":number,"price":number,"answer":"Bengali reply text"}
+
+Intents:
+- For receive/pay: if the user also says the customer's mobile number (e.g. 01712345678), put it in "phone" as English digits; never treat it as an amount.
+- income: money earned now (service, sales not tied to a stocked product, payment received). amt=total taka.
+- expense: money spent (bill, rent, salary, food, repair, giving money). amt=total.
+- receive (পাওনা): someone owes ME. "আবিরের কাছে ৫০০ পাবো", "আবির আমার কাছে ধার নিয়েছে/বাকি ৫০০". person=debtor.
+- pay (দেনা): I owe someone. "আবির আমার কাছে ৪০০ টাকা পাবে/পায", "আসিফকে ২০০ দিতে হবে", "আসিফের কাছ থেকে ধার নিয়েছি". person=creditor. Careful: পাবো/পাই (I get)=receive; পাবে/পায় (he gets, from me)=pay.
+- sale: I sold a product that exists in the data's products list. product=matching name from the list, qty=pieces (default 1), amt=TOTAL sale money (if "X করে"/per piece, amt=X*qty; if not said, 0).
+- buy: I bought stock. product, qty, unit_cost=price PER piece ("৫টা মটর ৫০০০ করে" -> qty5, unit_cost 5000; "৫টা মটর ২৫০০০ টাকায়/মোট" -> unit_cost 5000), price=selling price per piece if said else 0.
+- prod: only adding/updating a product in stock without a purchase expense (e.g. "দোকানে ১০ টা মটর আছে দাম ৬০০০"). product, qty, price, unit_cost.
+- answer: user asks a question (totals, profit, stock, who owes, product info, sales). Answer in Bengali using ONLY the provided data JSON; use Bengali digits and ৳ sign; be concise and complete (for a product give stock, buy price, sell price, stock value if available). If data is missing say so.
+- unknown: cannot understand. Put a short Bengali question in "answer".
+Use numbers (not strings) for numeric fields; omit unused fields.`;
+exports.handler=async e=>{
+ if(e.httpMethod!=='POST')return{statusCode:405,body:''};
+ const gk=process.env.GEMINI_API_KEY,ak=process.env.ANTHROPIC_API_KEY;if(!gk&&!ak)return{statusCode:500,body:'no key'};
+ let b;try{b=JSON.parse(e.body)}catch{return{statusCode:400,body:''}}
+ const text=String(b.text||'').slice(0,500),ctx=JSON.stringify(b.ctx||{}).slice(0,8000),msg=`App data: ${ctx}\n\nUser said: ${text}`;
+ try{let t='';
+ if(gk){const m=process.env.GEMINI_MODEL||'gemini-flash-lite-latest';
+  const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`,{method:'POST',headers:{'content-type':'application/json','x-goog-api-key':gk},body:JSON.stringify({systemInstruction:{parts:[{text:SYS}]},contents:[{role:'user',parts:[{text:msg}]}],generationConfig:{responseMimeType:'application/json',temperature:0,maxOutputTokens:700}})});
+  if(!r.ok)return{statusCode:502,body:await r.text()};const j=await r.json();t=((j.candidates||[])[0]?.content?.parts||[]).map(p=>p.text||'').join('')}
+ else{const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':ak,'anthropic-version':'2023-06-01'},body:JSON.stringify({model:process.env.AI_MODEL||'claude-haiku-5-5',max_tokens:600,system:SYS,messages:[{role:'user',content:msg}]})});
+  if(!r.ok)return{statusCode:502,body:await r.text()};const j=await r.json();t=(j.content||[]).map(c=>c.text||'').join('')}
+ const m=t.match(/\{[\s\S]*\}/);return{statusCode:200,headers:{'content-type':'application/json'},body:m?m[0]:'{"intent":"unknown"}'}}catch(err){return{statusCode:500,body:String(err)}}};

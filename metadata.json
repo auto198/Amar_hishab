@@ -1,0 +1,6 @@
+{
+  "name": "আমার হিসাব (Amar Hisab)",
+  "description": "মুখে বলুন, সহজে হিসাব রাখুন — ছোট ব্যবসা ও গ্যারেজের জন্য বাংলা হিসাব-নিকাশ ও ইনভেন্টরি অ্যাপ।",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

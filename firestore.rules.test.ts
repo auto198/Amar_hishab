@@ -1,0 +1,56 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+
+// Static & structural security verification of firestore.rules against the Dirty Dozen
+test('firestore.rules enforces all 8 pillars and blocks Dirty Dozen vectors', () => {
+  const rules = fs.readFileSync('firestore.rules', 'utf8');
+
+  assert.match(rules, /rules_version\s*=\s*'2';/);
+  assert.match(rules, /match\s+\/\{document=\*\*\}\s*\{\s*allow\s+read,\s*write:\s*if\s+false;\s*\}/);
+  assert.match(rules, /request\.auth\.token\.email\.lower\(\)\s*==\s*'autowelcome0@gmail\.com'/);
+  assert.match(rules, /request\.auth\.token\.email_verified\s*==\s*true/);
+  assert.match(rules, /function\s+isValidId\s*\(/);
+  assert.match(rules, /match\s+\/meta\/\{metaId\}/);
+  assert.match(rules, /trialDaysValue\(\)\s*>\s*0/);
+  assert.match(rules, /incoming\(\)\.status\s*==\s*'trial'/);
+  assert.match(rules, /allow\s+update:\s*if[\s\S]*isAdmin\(\)/);
+  assert.match(rules, /match\s+\/payments\/\{paymentId\}/);
+  assert.match(rules, /incoming\(\)\.status\s*==\s*'pending'/);
+  assert.match(rules, /existing\(\)\.status\s*==\s*'pending'/);
+  assert.match(rules, /resource\.data\.uid\s*==\s*request\.auth\.uid/);
+  assert.match(rules, /match\s+\/advice\/\{adviceId\}/);
+  assert.match(rules, /function\s+isValidAdvice\s*\(/);
+  assert.match(rules, /match\s+\/notes\/\{noteId\}/);
+  assert.match(rules, /function\s+isValidNote\s*\(/);
+  assert.match(rules, /match\s+\/purchases\/\{purchaseId\}/);
+  assert.match(rules, /function\s+isValidPurchase\s*\(/);
+  assert.match(rules, /match\s+\/sales\/\{saleId\}/);
+  assert.match(rules, /function\s+isValidSale\s*\(/);
+  assert.match(rules, /'sale_receivable'/);
+  assert.match(rules, /'expense_payable'/);
+  assert.match(rules, /'costUnknown'/);
+  assert.match(rules, /'cat'/);
+  assert.match(rules, /'personal'/);
+  assert.match(rules, /'deductPersonalFromProfit'/);
+  assert.match(rules, /match\s+\/catalog_items\/\{itemId\}/);
+  assert.match(rules, /function\s+isValidCatalogItem\s*\(/);
+  assert.match(rules, /match\s+\/user_item_rules\/\{ruleId\}/);
+  assert.match(rules, /function\s+isValidUserItemRule\s*\(/);
+  assert.match(rules, /'user_corrected'/);
+  assert.match(rules, /'inferred'/);
+  assert.match(rules, /match\s+\/product_aliases\/\{aliasId\}/);
+  assert.match(rules, /function\s+isValidProductAlias\s*\(/);
+  assert.match(rules, /match\s+\/product_stats\/\{statId\}/);
+  assert.match(rules, /function\s+isValidProductStats\s*\(/);
+  assert.match(rules, /match\s+\/product_aliases\/\{aliasId\}[\s\S]*allow\s+get,\s*list:\s*if\s*isOwner\(userId\);/);
+  assert.match(rules, /match\s+\/product_stats\/\{statId\}[\s\S]*allow\s+get,\s*list:\s*if\s*isOwner\(userId\);/);
+  assert.match(rules, /'notifyCustomerEmail'/);
+  assert.match(rules, /'emailStatus'/);
+  assert.match(rules, /'approvedAt'/);
+  assert.match(rules, /!\('approvedAt' in incoming\(\)\)/);
+  assert.doesNotMatch(rules, /1298Yt67/);
+  assert.doesNotMatch(rules, /fixauto517@gmail\.com/);
+  assert.doesNotMatch(rules, /allow\s+read\s*:\s*if\s*isSignedIn\(\)\s*;/);
+  assert.doesNotMatch(rules, /allow\s+list\s*:\s*if\s*isSignedIn\(\)\s*;/);
+});

@@ -1,0 +1,3150 @@
+{
+ "version": 1,
+ "buckets": {
+  "product": "বিক্রির পণ্য (স্টকে যায়, খরচ নয়)",
+  "personal": "ব্যক্তিগত খরচ",
+  "ask": "দুই রকম হতে পারে: একবার জিজ্ঞেস করো, উত্তর মনে রাখো (দোকান খরচ/বিক্রির পণ্য/ব্যক্তিগত)"
+ },
+ "shop_expense_keywords": [
+  "বিদ্যুৎ বিল",
+  "দোকান ভাড়া",
+  "বেতন",
+  "শ্রমিক",
+  "ইন্টারনেট",
+  "মোবাইল রিচার্জ",
+  "পানির বিল",
+  "গ্যাস বিল",
+  "চা নাস্তা",
+  "দোকানের ঝাড়ু",
+  "দোকান পরিষ্কার",
+  "ট্রাক ভাড়া",
+  "গাড়ি ভাড়া",
+  "লেবার",
+  "মেরামত",
+  "কুরিয়ার"
+ ],
+ "personal_expense_keywords": [
+  "বাজার",
+  "বাসা ভাড়া",
+  "সংসার",
+  "ওষুধ",
+  "ডাক্তার",
+  "স্কুল ফি",
+  "ছেলের",
+  "মেয়ের",
+  "নিজের জন্য",
+  "ব্যক্তিগত",
+  "ঈদ",
+  "কাপড়"
+ ],
+ "notes": "[অস্পষ্ট] চিহ্নিত নাম PDF-এর ভাঙা বাংলা অক্ষর থেকে অনুমান করা, মালিককে একবার যাচাই করতে হবে।",
+ "items": [
+  {
+   "name": "ব্যাটারি প্যাক ৪৮ ভোল্ট",
+   "aliases": [
+    "৪৮V ব্যাটারি সেট",
+    "ডিপ সাইকেল ব্যাটারি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি প্যাক ৬০ ভোল্ট",
+   "aliases": [
+    "৬০V ব্যাটারি সেট",
+    "অটো ব্যাটারি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রাশলেস ডিসি মোটর (BLDC)",
+   "aliases": [
+    "হাব মোটর",
+    "ইজি বাইক মোটর",
+    "ব্রাশলেস মোটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "গিয়ার্ড ডিসি মোটর",
+   "aliases": [
+    "গিয়ার মোটর",
+    "চেইন ড্রাইভ মোটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কন্ট্রোলার ৪৮ ভোল্ট",
+   "aliases": [
+    "৪৮V কন্ট্রোল বক্স",
+    "মোটর কন্ট্রোলার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কন্ট্রোলার ৬০ ভোল্ট",
+   "aliases": [
+    "৬০V কন্ট্রোল বক্স",
+    "অটো কন্ট্রোলার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "থ্রটল উইথ ব্যাটারি ইন্ডিকেটর",
+   "aliases": [
+    "ভোল্টেজ থ্রটল",
+    "চার্জ মিটার থ্রটল",
+    "অ্যাক্সিলারেটর গ্রিপ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সাধারণ থ্রটল",
+   "aliases": [
+    "স্পিড গ্রিপ",
+    "থ্রটল লিভার",
+    "রেস গ্রিপ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিসি-ডিসি কনভার্টার ৪৮-১২ ভোল্ট",
+   "aliases": [
+    "৪৮V থেকে ১২V কনভার্টার",
+    "লাইট-হর্ন কনভার্টার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিসি-ডিসি কনভার্টার ৬০-১২ ভোল্ট",
+   "aliases": [
+    "৬০V থেকে ১২V কনভার্টার",
+    "ভোল্টেজ ডাউন কনভার্টার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইউনিভার্সাল চার্জার",
+   "aliases": [
+    "ব্যাটারি চার্জার",
+    "স্মার্ট চার্জার",
+    "চার্জিং ইউনিট",
+    "চার্জার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক",
+   "aliases": [
+    "ব্রেক প্যাড",
+    "ড্রাম ব্রেক"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ড্রাম ব্রেক অ্যাসেম্বলি",
+   "aliases": [
+    "ব্রেক ড্রাম সেট",
+    "হুইল ব্রেক সেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক প্যাডেল",
+   "aliases": [
+    "ফুট ব্রেক লিভার",
+    "ব্রেক পাদানি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক ক্যাবল (ফ্রন্ট)",
+   "aliases": [
+    "সামনের ব্রেক তার",
+    "ব্রেক ওয়্যার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক ক্যাবল (রিয়ার)",
+   "aliases": [
+    "পিছনের ব্রেক তার",
+    "হ্যান্ড ব্রেক তার",
+    "ফুট ব্রেক তার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "থ্রটল অ্যাসেম্বলি",
+   "aliases": [
+    "থ্রটল সেট",
+    "গ্রিপ অ্যাসেম্বলি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এক্সিলারেটর ক্যাবল",
+   "aliases": [
+    "রেসের তার",
+    "থ্রটল ক্যাবল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিফারেনশিয়াল গিয়ার",
+   "aliases": [
+    "ডিফারেনশিয়াল সেট",
+    "ব্যাক গিয়ার বক্স"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রিয়ার এক্সেল",
+   "aliases": [
+    "পিছনের এক্সেল শাফট",
+    "চাকার শাফট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চাকা (হুইল রিম)",
+   "aliases": [
+    "রিম",
+    "চাকার রিম",
+    "অ্যালয় রিম",
+    "স্টিল রিম"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "টায়ার",
+   "aliases": [
+    "রাবার টায়ার",
+    "টিউবলেস টায়ার",
+    "টিউব টায়ার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "টিউব",
+   "aliases": [
+    "ইনার টিউব",
+    "টায়ারের টিউব"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হেডলাইট",
+   "aliases": [
+    "ফ্রন্ট লাইট",
+    "সামনের বাতি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইন্ডিকেটর লাইট",
+   "aliases": [
+    "সিগন্যাল লাইট",
+    "টার্ন লাইট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হর্ন",
+   "aliases": [
+    "ইলেকট্রিক হর্ন",
+    "১২V হর্ন",
+    "ভেঁপু"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ওয়াইপার মোটর ও ব্লেড",
+   "aliases": [
+    "গ্লাস ওয়াইপার",
+    "উইন্ডশিল্ড ওয়াইপার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সাসপেনশন স্প্রিং",
+   "aliases": [
+    "কয়েল স্প্রিং",
+    "শক স্প্রিং"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "শক অ্যাবজর্বার",
+   "aliases": [
+    "শকার",
+    "সাসপেনশন শকার",
+    "ড্যাম্পার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "টায়ার লিভার",
+   "aliases": [
+    "টায়ার খোলার রড",
+    "লিভার রড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইলেকট্রিক সুইচ",
+   "aliases": [
+    "কন্ট্রোল সুইচ",
+    "লাইট সুইচ",
+    "হর্ন সুইচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফিউজ বক্স",
+   "aliases": [
+    "ফিউজ হোল্ডার",
+    "প্রোটেকশন বক্স"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রিলে",
+   "aliases": [
+    "পাওয়ার রিলে",
+    "১২V রিলে",
+    "৪৮V রিলে",
+    "৬০V রিলে"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ওয়্যারিং হারনেস",
+   "aliases": [
+    "মেইন তারের সেট",
+    "ক্যাবল হারনেস"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইগনিশন সুইচ",
+   "aliases": [
+    "চাবি সুইচ",
+    "স্টার্ট সুইচ",
+    "লক সুইচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিসপ্লে মিটার",
+   "aliases": [
+    "ডিজিটাল ডিসপ্লে",
+    "ইন্সট্রুমেন্ট প্যানেল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "স্পিডোমিটার",
+   "aliases": [
+    "গতি মিটার",
+    "স্পিড ডিসপ্লে"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি চার্জ ইন্ডিকেটর",
+   "aliases": [
+    "চার্জ মিটার",
+    "ভোল্ট মিটার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মাস্টার সিলিন্ডার",
+   "aliases": [
+    "হাইড্রোলিক ব্রেক পাম্প",
+    "ব্রেক মাস্টার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক ডিস্ক",
+   "aliases": [
+    "ডিস্ক রোটর",
+    "ডিস্ক ব্রেক প্লেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এক্সেল বিয়ারিং",
+   "aliases": [
+    "হাব বিয়ারিং",
+    "চাকার বিয়ারিং"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চেইন বা বেল্ট",
+   "aliases": [
+    "ড্রাইভ চেইন",
+    "পাওয়ার বেল্ট",
+    "ভি-বেল্ট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "স্প্রোকেট",
+   "aliases": [
+    "চেইন গিয়ার",
+    "ফ্রন্ট স্প্রোকেট",
+    "রিয়ার স্প্রোকেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটর মাউন্ট",
+   "aliases": [
+    "মোটর ব্র্যাকেট",
+    "মোটর সাপোর্ট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কন্ট্রোলার মাউন্ট",
+   "aliases": [
+    "কন্ট্রোলার ব্র্যাকেট",
+    "কন্ট্রোলার হোল্ডার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি লক",
+   "aliases": [
+    "ব্যাটারি কেস লক",
+    "চাবি লক"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চার্জার সকেট",
+   "aliases": [
+    "চার্জিং পোর্ট",
+    "চার্জার পিন সকেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিসপ্লে প্রোটেক্টর",
+   "aliases": [
+    "মিটার গ্লাস",
+    "ডিসপ্লে কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সাইড স্ট্যান্ড",
+   "aliases": [
+    "পাশের স্ট্যান্ড",
+    "সাইড পাদানি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সেন্টার স্ট্যান্ড",
+   "aliases": [
+    "মেইন স্ট্যান্ড",
+    "মাঝের স্ট্যান্ড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি কানেক্টর ক্যাবল",
+   "aliases": [
+    "ব্যাটারি জাম্পার তার",
+    "টার্মিনাল ক্যাবল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি টার্মিনাল ক্ল্যাম্প",
+   "aliases": [
+    "ব্যাটারি ক্লিপ",
+    "পজিটিভ ক্ল্যাম্প",
+    "নেগেটিভ ক্ল্যাম্প"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি ম্যানেজমেন্ট সিস্টেম (BMS)",
+   "aliases": [
+    "লিথিয়াম বিএমএস",
+    "ব্যাটারি প্রোটেকশন বোর্ড",
+    "বিএমএস"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রিভার্স গিয়ার সুইচ",
+   "aliases": [
+    "ব্যাক সুইচ",
+    "রিভার্স বাটন"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হাই-লো স্পিড সুইচ",
+   "aliases": [
+    "স্পিড মোড সুইচ",
+    "গিয়ার মোড সুইচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফর্ক অ্যাসেম্বলি",
+   "aliases": [
+    "সামনের ফর্ক",
+    "হ্যান্ডেল ফর্ক সেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "স্টিয়ারিং হ্যান্ডেলবার",
+   "aliases": [
+    "হ্যান্ডেল রড",
+    "স্টিয়ারিং বার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "স্টিয়ারিং বিয়ারিং (কোন-সেট)",
+   "aliases": [
+    "হ্যান্ডেল বিয়ারিং",
+    "কোন সেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "র‍্যাক অ্যান্ড পিনিয়ন / স্টিয়ারিং বক্স",
+   "aliases": [
+    "স্টিয়ারিং গিয়ার বক্স",
+    "টার্নিং বক্স"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "টাই রড এন্ড",
+   "aliases": [
+    "বল জয়েন্ট",
+    "স্টিয়ারিং রড এন্ড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "লিফ স্প্রিং (কামানি)",
+   "aliases": [
+    "কামানি পাতা",
+    "লিফ সাসপেনশন",
+    "কামানি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কামানি ইউ-বোল্ট",
+   "aliases": [
+    "লিফ বোল্ট",
+    "স্প্রিং ক্ল্যাম্প বোল্ট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কামানি শ্যাকল ও পিন",
+   "aliases": [
+    "শ্যাকল সেট",
+    "সাসপেনশন পিন"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হাব অ্যাসেম্বলি",
+   "aliases": [
+    "চাকার হাব",
+    "হুইল হাব"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হুইল নাট ও স্টাড",
+   "aliases": [
+    "চাকার নাট",
+    "হুইল বোল্ট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "প্রপেলার শাফট",
+   "aliases": [
+    "ড্রাইভ শাফট",
+    "কানেক্টিং শাফট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইউনিভার্সাল জয়েন্ট (ইউ-জয়েন্ট)",
+   "aliases": [
+    "ইউ-জয়েন্ট",
+    "ক্রস পিস"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক লাইনিং",
+   "aliases": [
+    "ব্রেক ফেসিং",
+    "রিভেট ব্রেক শু"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হ্যান্ড ব্রেক লিভার",
+   "aliases": [
+    "পার্কিং ব্রেক লিভার",
+    "হ্যান্ড ব্রেক"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক সিলিন্ডার (হুইল সিলিন্ডার)",
+   "aliases": [
+    "ব্রেক পিন সিলিন্ডার",
+    "হাইড্রোলিক হুইল সিলিন্ডার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক ফ্লুইড (ব্রেক অয়েল)",
+   "aliases": [
+    "ডট-৩ ব্রেক অয়েল",
+    "ডট-৪ ব্রেক অয়েল",
+    "হাইড্রোলিক অয়েল"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিফারেনশিয়াল অয়েল (গিয়ার অয়েল)",
+   "aliases": [
+    "গিয়ার লুব",
+    "৮০W-৯০ গিয়ার অয়েল",
+    "৮৫W-১৪০ গিয়ার অয়েল",
+    "গিয়ার অয়েল"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিফারেনশিয়াল সিল ও গ্যাসকেট",
+   "aliases": [
+    "অয়েল সিল",
+    "ডিফারেনশিয়াল প্যাকিং"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "টেল লাইট / ব্রেক লাইট",
+   "aliases": [
+    "পিছনের বাতি",
+    "ব্যাক লাইট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফ্ল্যাশার রিলে",
+   "aliases": [
+    "ইন্ডিকেটর ফ্ল্যাশার",
+    "সিগন্যাল রিলে"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিমার সুইচ",
+   "aliases": [
+    "হাই-লো বিম সুইচ",
+    "হেডলাইট সুইচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হ্যাজার্ড সুইচ",
+   "aliases": [
+    "পার্কিং লাইট সুইচ",
+    "ডাবল ইন্ডিকেটর সুইচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এমসিবি (MCB) সার্কিট ব্রেকার",
+   "aliases": [
+    "মেইন ব্রেকার",
+    "ব্যাটারি ব্রেকার সুইচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চার্জিং পোর্ট কভার",
+   "aliases": [
+    "সকেট ক্যাপ",
+    "রাবার কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ভোল্ট-অ্যাম্পিয়ার মিটার",
+   "aliases": [
+    "ডিজিটাল ওয়াট মিটার",
+    "ডিজিটাল ভোল্ট মিটার",
+    "চার্জ মনিটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইউএসবি চার্জার পোর্ট",
+   "aliases": [
+    "মোবাইল চার্জার",
+    "৫V ইউএসবি সকেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সাইড ভিউ মিরর (লুকিং গ্লাস)",
+   "aliases": [
+    "ব্যাক মিরর",
+    "সাইড গ্লাস"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "উইন্ডশিল্ড গ্লাস",
+   "aliases": [
+    "সামনের কাচ",
+    "গ্লাস"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "উইন্ডশিল্ড রাবার",
+   "aliases": [
+    "বিডিং গ্লাস রাবার",
+    "উইন্ডশিল্ড সিল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ড্রাইভার সিট",
+   "aliases": [
+    "চালকের আসন",
+    "সামনের সিট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "প্যাসেঞ্জার সিট / বেঞ্চ সিট",
+   "aliases": [
+    "যাত্রী আসন",
+    "পিছনের সিট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফ্লোর ম্যাট",
+   "aliases": [
+    "মেঝের ম্যাট",
+    "রাবার ম্যাট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "বাম্পার (ফ্রন্ট/রিয়ার)",
+   "aliases": [
+    "সামনের বাম্পার",
+    "পিছনের বাম্পার",
+    "সেফ গার্ড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মাডগার্ড / ফেন্ডার",
+   "aliases": [
+    "কাদা রক্ষক",
+    "চাকার কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ক্যানোপি / ছাদ কভার",
+   "aliases": [
+    "ছাদের ছাউনি",
+    "ফাইবার ছাদ",
+    "মেটাল ছাদ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডোর লক / কেবিন ল্যাচ",
+   "aliases": [
+    "দরজার লক",
+    "সাইড ল্যাচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্যাটারি ট্রে বক্স",
+   "aliases": [
+    "ব্যাটারি কেস",
+    "ব্যাটারি ট্রে"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটর কুলিং ফ্যান / কভার",
+   "aliases": [
+    "মোটর কভার",
+    "ভেন্টিলেশন কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "অ্যাক্সিলারেটর পেডেল",
+   "aliases": [
+    "ফুট থ্রটল",
+    "পায়ের রেস প্যাডেল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ক্লাচ/ব্রেক রাবার প্যাড",
+   "aliases": [
+    "প্যাডেল রাবার",
+    "ব্রেক রাবার কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "জ্যাক / হুইল জ্যাক",
+   "aliases": [
+    "কার জ্যাক",
+    "অটো জ্যাক",
+    "লিফটিং জ্যাক"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হুইল স্প্যানার / রেঞ্চ",
+   "aliases": [
+    "চাকার রেঞ্চ",
+    "নাট খোলার রেঞ্চ"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "গ্রিজ গান ও গ্রিজ",
+   "aliases": [
+    "লুব্রিকেটিং গ্রিজ",
+    "চ্যাসিস গ্রিজ",
+    "গ্রিজ"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ক্যাবল টাই / জিপ টাই",
+   "aliases": [
+    "তার বাঁধার টাই",
+    "কেবল ক্লিপ"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রিফ্লেক্টর টেপ / স্টিকার",
+   "aliases": [
+    "রেডিয়াম টেপ",
+    "সেফ রিফ্লেক্টর"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মিনি কন্ট্রোলার",
+   "aliases": [
+    "ছোট কন্ট্রোল বক্স"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডায়োড",
+   "aliases": [
+    "ইলেকট্রনিক ডায়োড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চার্জার কর্ড",
+   "aliases": [
+    "চার্জিং কর্ড তার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মিশুক মোটর",
+   "aliases": [
+    "মিশুকের মোটর"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডাটাই মোটর",
+   "aliases": [
+    "ডাটাই মডেলের মোটর"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডাটাই কন্ট্রোলার",
+   "aliases": [
+    "ডাটাই মডেলের কন্ট্রোলার"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চায়না ওয়্যারিং তার",
+   "aliases": [
+    "চায়না ওয়্যারিং সেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সামনের চাকার স্পিন্ডেল",
+   "aliases": [
+    "হুইল স্পিন্ডেল"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হর্ন ক্লিপ",
+   "aliases": [
+    "হর্ন মাউন্টিং ক্লিপ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মসফেট পাওয়ার",
+   "aliases": [
+    "মসফেট ট্রানজিস্টর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এম সেভেন জেনারেল ডায়োড",
+   "aliases": [
+    "M7 জেনারেল ডায়োড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফিল্টার ক্যাপাসিটর",
+   "aliases": [
+    "কন্ট্রোলার ফিল্টার ক্যাপাসিটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "পিএফ ক্যাপাসিটর",
+   "aliases": [
+    "PF ক্যাপাসিটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "বুস্টার ক্যাপাসিটর",
+   "aliases": [
+    "বুস্ট ক্যাপাসিটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সি পিন ড্রাম ইনার কয়েল",
+   "aliases": [
+    "৬-পিন ড্রাম ইনার কয়েল"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এসএমডি ট্রানজিস্টর (Y1, G1, 1SC, 1SD, Y2)",
+   "aliases": [
+    "SMD ট্রানজিস্টর সিরিজ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এমসিইউ (MCU)",
+   "aliases": [
+    "মাইক্রোকন্ট্রোলার ইউনিট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সিপিইউ (CPU)",
+   "aliases": [
+    "কন্ট্রোলার প্রসেসর ইউনিট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এলএম ৩৫৮ (LM358)",
+   "aliases": [
+    "LM358 আইসি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এলএম ৩২৪ (LM324)",
+   "aliases": [
+    "LM324 আইসি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "৭৮এল০৫ ভোল্টেজ রেগুলেটর",
+   "aliases": [
+    "78L05 ভোল্টেজ রেগুলেটর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রেগুলেটর আইসি",
+   "aliases": [
+    "ভোল্টেজ রেগুলেটর আইসি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "১০১৩ / ১৩০০৩ ট্রানজিস্টর",
+   "aliases": [
+    "1013 ট্রানজিস্টর",
+    "13003 ট্রানজিস্টর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রিজ ডায়োড",
+   "aliases": [
+    "চার্জার ব্রিজ ডায়োড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "জেনার ডায়োড",
+   "aliases": [
+    "চার্জার জেনার ডায়োড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফিউজ হোল্ডার",
+   "aliases": [
+    "চার্জার ফিউজ হোল্ডার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ফিউজ",
+   "aliases": [
+    "চার্জার ফিউজ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রেগুলেটর চ্যানেল",
+   "aliases": [
+    "চার্জার রেগুলেটর চ্যানেল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সেফ রাবার",
+   "aliases": [
+    "চার্জার সেফ রাবার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "অ্যাম্পিয়ার মিটার",
+   "aliases": [
+    "চার্জার অ্যাম্পিয়ার মিটার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "এলইডি লাইট (চার্জার)",
+   "aliases": [
+    "চার্জ ইন্ডিকেটর এলইডি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "১২ ভোল্ট ডিসি ফ্যান",
+   "aliases": [
+    "চার্জার কুলিং ফ্যান"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটর আইসি",
+   "aliases": [
+    "মোটরের ভেতরের আইসি"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সেন্সর আইসি / সেন্সর মোটর",
+   "aliases": [
+    "হল সেন্সর"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটরের তার ও আইসির তার",
+   "aliases": [
+    "মোটর ফেজ তার",
+    "সেন্সর তার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ম্যাগনেট ও ম্যাগনেট বিস্কিট",
+   "aliases": [
+    "মোটর চুম্বক",
+    "বিস্কিট ম্যাগনেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটরের শ্যাফট",
+   "aliases": [
+    "মোটর স্পিন্ডেল শ্যাফট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটরের বডি / সামনের ও পেছনের পার্ট",
+   "aliases": [
+    "বডি ও ব্যাক এন্ড কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "আর্মেচার",
+   "aliases": [
+    "মোটর আর্মেচার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মোটরের বিয়ারিং",
+   "aliases": [
+    "মোটর বল বিয়ারিং"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কানেক্টর ওয়্যারিং",
+   "aliases": [
+    "কানেক্টর তার"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ছোট মাছি বা মিনি ইন্ডিকেটর",
+   "aliases": [
+    "পাইলট বাল্ব"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "পাউডার ব্যাটারি চার্জার কর্ড",
+   "aliases": [
+    "ড্রাই ব্যাটারি চার্জার কর্ড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "পানি ব্যাটারি চার্জার কর্ড",
+   "aliases": [
+    "লিকুইড ব্যাটারি চার্জার কর্ড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "পার্কিং লাইট",
+   "aliases": [
+    "পার্কিং ল্যাম্প"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মেইন লাইট",
+   "aliases": [
+    "মেইন হেডলাইট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চ্যাসিস ফ্রেম",
+   "aliases": [
+    "মূল কাঠামো ফ্রেম"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডলনা ক্ল্যাম্প",
+   "aliases": [
+    "ডলনা ফিক্সিং ক্ল্যাম্প"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হ্যান্ডেল কভার",
+   "aliases": [
+    "স্টিয়ারিং কভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সিট সেট",
+   "aliases": [
+    "সম্পূর্ণ আসন সেট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কাঁচি ঝুলা",
+   "aliases": [
+    "সাসপেনশন লিংক",
+    "ঝুলা"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "জেলী বুশ",
+   "aliases": [
+    "রাবার জেলী বুশ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক রড",
+   "aliases": [
+    "ব্রেক কানেক্টিং রড"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক পাইপ",
+   "aliases": [
+    "ব্রেক লাইন পাইপ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ব্রেক ক্যাম",
+   "aliases": [
+    "ড্রাম ব্রেক ক্যাম"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "হুইল ক্যাপ",
+   "aliases": [
+    "চাকার কভার ক্যাপ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "টুলস সেট",
+   "aliases": [
+    "যন্ত্রপাতির সেট"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "চ্যাসিস বুশ",
+   "aliases": [
+    "ফ্রেম বুশ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কেবিন রিয়ার গ্লাস",
+   "aliases": [
+    "পেছনের কেবিন কাচ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ড্যাশবোর্ড",
+   "aliases": [
+    "ড্যাশবোর্ড প্যানেল"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সিট ফ্রেম",
+   "aliases": [
+    "আসনের লোহার ফ্রেম"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "গিয়ার লিভার",
+   "aliases": [
+    "গিয়ার পরিবর্তন লিভার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ক্লাচ ক্যাবল",
+   "aliases": [
+    "ক্লাচ কন্ট্রোল তার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ডিফারেনশিয়াল গিয়ার বক্স",
+   "aliases": [
+    "ডিফারেনশিয়াল কেসিং ও গিয়ার"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "সাসপেনশন শক",
+   "aliases": [
+    "শক অ্যাবজর্বার ইউনিট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কয়েল সিল বুশ",
+   "aliases": [
+    "কয়েল সিলিং বুশ"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কার্বুরেটর",
+   "aliases": [
+    "ফুয়েল মিক্সিং ইউনিট"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কার্বুরেটর ফ্রেম",
+   "aliases": [
+    "কার্বুরেটর ফ্রেম"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "কার্বুরেটর পিন",
+   "aliases": [
+    "কার্বুরেটর স্লাইড পিন"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "বডিয়া পার্টস",
+   "aliases": [
+    "বডিয়া যন্ত্রাংশ"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইঞ্জিন অয়েল",
+   "aliases": [
+    "লুব্রিকেটিং ইঞ্জিন তেল"
+   ],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইঞ্জিন কিক স্টার্ট",
+   "aliases": [
+    "কিক স্টার্ট মেকানিজম"
+   ],
+   "bucket": "product",
+   "uncertain": false,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "রিকশা চাপা (ওয়্যারিং)",
+   "aliases": [
+    "রিকশা চাপা ওয়্যারিং সেট"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মিশুক চাপা (ওয়্যারিং)",
+   "aliases": [
+    "মিশুক চাপা ওয়্যারিং সেট"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "ইজি বাইক চাপা (ওয়্যারিং)",
+   "aliases": [
+    "ইজি বাইক চাপা ওয়্যারিং সেট"
+   ],
+   "bucket": "product",
+   "uncertain": true,
+   "source": "garage_pdf"
+  },
+  {
+   "name": "মিনিকেট চাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "নাজিরশাইল চাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পাইজাম চাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বিআর-২৮ চাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পোলাওর চাল (চিনিগুঁড়া)",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আতপ চাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সাদা আটা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লাল আটা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ময়দা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সয়াবিন তেল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সরিষার তেল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "রাইস ব্রান তেল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মসুর ডাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মুগ ডাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খেসারি ডাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ছোলার ডাল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বুট",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চিনি",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আখের গুড়",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খেজুর গুড়",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আয়োডিনযুক্ত লবণ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চা পাতা",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কফি পাউডার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হলুদ গুঁড়ো",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মরিচ গুঁড়ো",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ধনিয়া গুঁড়ো",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "জিরা গুঁড়ো",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আস্ত জিরা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "তেজপাতা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "দারুচিনি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "এলাচ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লবঙ্গ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গোলমরিচ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সাদা তিল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কালোজিরা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মেথি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সরিষা দানা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পাঁচফোড়ন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সেমাই",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "নুডলস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সুজি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চিড়া",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মুড়ি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বিস্কুট",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পাউরুটি",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গুঁড়ো দুধ",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কনডেন্সড মিল্ক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সস / কেচাপ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ভিনেগার",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সয়া সস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আলু",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "দেশি পেঁয়াজ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ইন্ডিয়ান পেঁয়াজ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "রসুন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আদা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাঁচামরিচ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টমেটো",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বেগুন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শসা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লাউ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মিষ্টি কুমড়া",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চালকুমড়া",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "করলা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পটল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ঝিঙে",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চিচিঙ্গা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ঢেঁড়স",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বরবটি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শিম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মটরশুঁটি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ফুলকপি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বাঁধাকপি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গাজর",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মুলা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কচু",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লতি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কলার মোচা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাঁচকলা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সজনে ডাঁটা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পালং শাক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লাল শাক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পুঁই শাক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কলমি শাক",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পাট শাক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সরিষা শাক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মেথি শাক",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ধনেপাতা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পুদিনাপাতা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাগজি লেবু",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ক্যাপসিকাম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বিটরুট",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ব্রকলি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": true,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কলা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আপেল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কমলা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মাল্টা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পেয়ারা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আনারস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পেঁপে",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "রুই মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাতলা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মৃগেল মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পাঙাশ মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "তেলাপিয়া মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কৈ মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শিং মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মাগুর মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": true,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টাকি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শোল মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পাবদা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "রয়না/লইট্যা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": true,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টেংরা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বাটা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বাইম মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": true,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ইলিশ মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চিংড়ি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কোরাল মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "রূপচাঁদা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বোয়াল মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আইড় মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চিতল মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সিলভার কার্প মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গ্রাস কার্প মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মিরর কার্প মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাজলি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মলা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ঢেলা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাচকি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পুঁটি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চাঁদা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বাতাসি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ফলি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খলিশা মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টকি মাছ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গরুর মাংস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গরুর কলিজা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গরুর নেহারি / পায়া",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খাসির মাংস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খাসির কলিজা",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ভেড়ার মাংস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ব্রয়লার মুরগি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কক মুরগি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লেয়ার মুরগি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "দেশি মুরগি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হাঁসের মাংস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কোয়েল পাখির মাংস",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মুরগির ডিম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হাঁসের ডিম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কোয়েলের ডিম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গোসলের সাবান",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বডি ওয়াশ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শ্যাম্পু",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হেয়ার কন্ডিশনার",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হেয়ার অয়েল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টুথপেস্ট",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টুথব্রাশ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মাউথওয়াশ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ফেসওয়াশ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "স্ক্রাব",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ময়েশ্চারাইজার / লোশন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ফেস ক্রিম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "সানস্ক্রিন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লিপ বাম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বডি স্প্রে / ডিওডোরেন্ট",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পারফিউম",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শেভিং ফোম / জেল",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শেভিং রেজার / ব্লেড",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "আফটার শেভ লোশন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "স্যানিটারি ন্যাপকিন",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "চিরুনি",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": true,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হেয়ার ব্যান্ড / ক্লিপ",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কটন বাড",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "নেইল কাটার",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টিস্যু পেপার (ফেসিয়াল)",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টয়লেট টিস্যু",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হ্যান্ড ওয়াশ",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কাপড় কাচার সাবান",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ডিটারজেন্ট পাউডার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "লিকুইড ডিটারজেন্ট",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ফ্যাব্রিক সফটনার",
+   "aliases": [],
+   "bucket": "personal",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "বাসন মাজার সাবান / লিকুইড",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ফ্লোর ক্লিনার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টয়লেট ক্লিনার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "গ্লাস ক্লিনার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মশা মারার কয়েল / স্প্রে",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ম্যাচ বা লাইটার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মোমবাতি",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "ব্যাটারি সেল",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "কলম",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খাতা / নোটবুক",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পেন্সিল",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "রাবার / ইরেজার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "শার্পনার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "স্কেল",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "টেপ / আঠা",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "পলিথিন / শপিং ব্যাগ",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "মাস্ক",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": true,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "হ্যান্ড স্যানিটাইজার",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  },
+  {
+   "name": "খাবার পানির জার / বোতল",
+   "aliases": [],
+   "bucket": "ask",
+   "uncertain": false,
+   "source": "personal_pdf"
+  }
+ ]
+}
